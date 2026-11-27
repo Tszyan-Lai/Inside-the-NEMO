@@ -109,8 +109,21 @@ The game uses several programming techniques to create its interactive experienc
 
 
 ## Screenshots
-![Example screenshot](./img/screenshot.png)
-<!-- If you have screenshots you'd like to share, include them here. -->
+
+### Start Screen
+![Start Screen](Screenshots/start-screen.png)
+
+### Gameplay
+![Main Gameplay](Screenshots/gameplay.png)
+
+### Correct Answer
+![Correct Answer Feedback](Screenshots/correct-answer.png)
+
+### Incorrect Answer
+![Incorrect Answer Feedback](Screenshots/incorrect-answer.png)
+
+### Game Over
+![Game Over](Screenshots/game-over.png)
 
 
 ## Project Status
