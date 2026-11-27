@@ -91,7 +91,7 @@ If all 10 rounds are completed, the final score determines whether the player wi
 ## Setup
 The game is developed using Microsoft MakeCode Arcade.
 - Visit Microsoft MakeCode Arcade.[_here_](https://arcade.makecode.com/)
-- Download the file and open the project in the MakeCode Arcade editor.
+- Download the file in **My Project** and open the project in the MakeCode Arcade editor.
 - Import the project file or enter the provided source code in the Python editor.
 - Run the game using the built-in simulator.
 - Follow the on-screen instructions to play.
