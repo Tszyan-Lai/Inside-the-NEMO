@@ -1,5 +1,6 @@
 # Inside-the-NEMO
 > An interactive shape-recognition game developed with Microsoft MakeCode Arcade, exploring how simple gameplay can encourage visual recognition, attention and problem-solving.
+
 > Live demo [_here_](https://arcade.makecode.com/S24543-72213-50871-39110). 
 
 
@@ -11,7 +12,6 @@
 * [Setup](#setup)
 * [Technical Implementation](#technical-implementation)
 * [Screenshots](#screenshots)
-* [How to Play](#how-to-play)
 * [Project Status](#project-status)
 * [Future Improvement](#future-improvement)
 * [Acknowledgements](#acknowledgements)
@@ -115,6 +115,7 @@ The game uses several programming techniques to create its interactive experienc
 
 ## Project Status
 Project is: Prototype / In Development
+
 This project is developed as part of a game design and development assignment.
 The current prototype includes the core gameplay loop, randomised shape questions, interactive controls, scoring and life systems, and win/lose conditions.
 
